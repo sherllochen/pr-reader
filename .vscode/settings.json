@@ -1,0 +1,8 @@
+{
+  "chat.tools.terminal.autoApprove": {
+    "/^ruby /Users/junjiechen/dev/treasures-pr-reviews/get_pr_comments\\.rb$/": {
+      "approve": true,
+      "matchCommandLine": true
+    }
+  }
+}
